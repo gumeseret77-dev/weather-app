@@ -1,0 +1,115 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EAF4FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HOSSANA WEATHER"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#14283F"
+            android:gravity="center"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/cityText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hossana, Ethiopia"
+            android:textSize="20sp"
+            android:textColor="#526579"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/dateText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Today"
+            android:textSize="14sp"
+            android:textColor="#526579"
+            android:gravity="center"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/tempText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="--°C"
+            android:textSize="64sp"
+            android:textStyle="bold"
+            android:textColor="#14283F"
+            android:gravity="center"
+            android:paddingTop="15dp"/>
+
+        <TextView
+            android:id="@+id/conditionText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Loading weather..."
+            android:textSize="22sp"
+            android:textColor="#526579"
+            android:gravity="center"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:padding="15dp"
+            android:layout_marginTop="20dp"
+            android:background="#FFFFFF">
+
+            <TextView
+                android:id="@+id/humidityText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Humidity\n--%"
+                android:textSize="17sp"
+                android:textColor="#14283F"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/windText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Wind\n-- km/h"
+                android:textSize="17sp"
+                android:textColor="#14283F"
+                android:gravity="center"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/refreshButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Refresh Weather"
+            android:layout_marginTop="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="7-Day Weather Forecast"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="#14283F"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="15dp"/>
+
+        <LinearLayout
+            android:id="@+id/forecastContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </LinearLayout>
+</ScrollView>
